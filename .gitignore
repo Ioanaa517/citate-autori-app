@@ -1,0 +1,19 @@
+#dependente 
+node_modules/
+package-lock.json
+
+#fisiere de sistem 
+.DS_Store
+Thumbs.db
+
+#fisiere de configurare environment 
+.env
+.env.local
+
+#directoare de build
+dist/
+build/
+
+#logs
+*.log
+npm-debug.log*
